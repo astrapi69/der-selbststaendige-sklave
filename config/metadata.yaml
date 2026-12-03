@@ -10,12 +10,12 @@ lang: de-DE
 # Identifikation
 identifier: "https://consciouspath.pub/der-selbststaendige-sklave"
 isbn:
-  paperback: ""
-  hardcover: ""
+  paperback: "9798198775985"
+  hardcover: "9798198847347"
 asin:
-  ebook: ""
-  paperback: ""
-  hardcover: ""
+  ebook: "B0H2C2K8VX"
+  paperback: "B0H339DQ8S"
+  hardcover: "B0H33FJ8RJ"
 
 # Verlag
 publisher: "Conscious Path Publishing"
