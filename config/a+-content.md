@@ -17,6 +17,7 @@ Der Autor rechnet nach: Ein Normalverdiener zahlt über 45 Arbeitsjahre mindeste
 * **Modul-Titel Option 3:** Die Rechnung eines Arbeitslebens
 * **Titel:** Der selbstständige Sklave
 * **Text:** Anderthalb Millionen Euro nimmt der Staat einem Normalverdiener in einem Arbeitsleben ab, und das ist erst die halbe Rechnung. Der Autor schreibt als jemand, der selbst einzahlt und zur Sandwich-Generation gehört. Persönlich, direkt, ohne akademische Distanz, mit Deutschland und Griechenland als Fallstudien.
+* **Text(Italien):** Was nimmt der Staat einem Normalverdiener in einem Arbeitsleben ab? Der Autor rechnet nach, Position für Position, und kommt auf eine Summe, die erst die halbe Rechnung ist. Er schreibt als jemand, der selbst einzahlt und zur Sandwich-Generation gehört. Persönlich, direkt, ohne akademische Distanz, mit Deutschland und Griechenland als Fallstudien.
 * **Bild-Prompt:** A symbolic watercolor painting of a person at a kitchen table with an enormous unrolled receipt cascading to the floor, a small bird cage with its door open beside it, gray morning light through a window. Muted slate gray, rust red and faded ochre tones. Sober, weary, honest mood. Conceptual illustration with generous negative space. No text. --ar 97:60 --v 6.1 --style raw --q 2
 * **Bild-ALT-Text:** (93 Zeichen)
   Person am Küchentisch, ein Kassenzettel reicht bis zum Boden, daneben ein offener Vogelkäfig.
